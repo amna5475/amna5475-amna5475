@@ -1,6 +1,6 @@
 # Hi, I'm Amna Afzal 👋
 
-### Full Stack Software Engineer | Backend & AI
+### Full Stack Software Engineer | Node.js | TypeScript | React/Next.js | PostgreSQL | Redis | AI Chatbot
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amna_Afzal-blue)](https://linkedin.com/in/amna-afzal-u)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green)](https://amna-afzal-dev-wy1dchy.gamma.site/)
